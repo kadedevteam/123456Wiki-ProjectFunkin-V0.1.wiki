@@ -1,0 +1,1 @@
+[Home]() - Setup - Common Problems - Features - Modcharting - Assets - Adding Poses - Adding Songs - Adding Custom Weeks - Adding Custom Characters - Healthbar Colors - Discord RPC - Cutscenes
